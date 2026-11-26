@@ -1,0 +1,42 @@
+# Python and Jupyter caches (at any directory depth)
+__pycache__/
+.pycache/
+*.py[cod]
+.ipynb_checkpoints/
+.ipython/
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local Python environments
+.venv/
+venv/
+
+# Temporary files and editor backups
+.tmp/
+tmp/
+temp/
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Build and packaging artifacts; keep builder scripts trackable
+build/
+builder/
+_build/
+dist/
+*.egg-info/
+
+# Notebook exports and exercise results
+output/
+outputs/
+results/
+session1_results.zip
+session2_results.zip
+
+# Operating system metadata
+.DS_Store
+Thumbs.db

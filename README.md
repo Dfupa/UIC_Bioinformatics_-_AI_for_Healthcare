@@ -95,3 +95,41 @@ replace format documentation or format-aware validation.
 | VCF | Variants and optional genotypes | POS is 1-based; `REF` depends on the reference | Controlled parser or VCF-aware tool | `REF` versus FASTA |
 | GFF3/GTF | Genome annotation | Nine fields; 1-based closed; attribute grammars differ | Controlled parser or annotation library | IDs, parents, bounds, protein identifiers |
 | BED | Genomic intervals | 0-based half-open | Controlled parser or interval-aware tool | Bounds and overlaps |
+
+## Module 04: Advanced Topics in AI for Healthcare
+
+Teaching materials for thematic block 2, in UIC's master's programme **Bioinformatics & AI in Health**. The current session connects clinical text inspection with tokenization, phrase extraction, assertion handling, and evaluation. Students make one phrase-pattern edit, measure its effect, and explain an error that requires human review.
+
+This block is growing. Session 1 is available so far.
+
+### Module map
+
+| Module | Focus |
+|---|---|
+| [Module04_02](Module04_02/) | Thematic block 2: Parsing unstructured medical notes and extracting clinical data with language models, including Spanish- and Catalan-language clinical text. |
+
+### Find your way through Module04_02
+
+| Start here | What it contains |
+|---|---|
+| [Session 1 notebook](Module04_02/notebooks/S01_clinical_nlp_intro.ipynb) | Inspect clinical fragments, tokenize and segment sentences with spaCy, extract phrases, assign affirmed/negated/uncertain assertions, and evaluate exact spans. Includes a guided comparison of phrase coverage and assertion scope, error analysis, and reviewed exports. |
+| [Clinical fragments](Module04_02/data/S01_clinical_fragments.jsonl) | 96 synthetic notes: 48 English, 24 Spanish, 12 Catalan, and 12 mixed-language records. |
+| [Visible reference annotations](Module04_02/data/S01_gold_visible.jsonl) | Reference entity spans and assertions for evaluation. Only annotated records are scored; unannotated items are not negatives. |
+| [Seed lexicon](Module04_02/data/S01_seed_lexicon.csv) | Language-specific phrases, entity labels, and canonical hints for the extraction baseline. |
+| [Notebook helpers](Module04_02/notebooks/utils/) | Supplied functions for input and offset validation, extraction, assertion checks, evaluation, review queues, and reproducible exports. |
+| [Session 1 requirements](Module04_02/requirements-S01.txt) | Pinned dependencies for the local notebook environment. |
+
+The session uses blank spaCy pipelines with tokenizers and sentence segmentation, plus phrase-matching rules. No trained clinical NER model is required. The exercises examine incomplete phrase coverage and negation-scope errors; students must check extracted rows against the original text.
+
+### Software requirements for Module04_02
+
+Install the Session 1 dependencies in your course Python environment. From the repository root:
+
+```bash
+python -m pip install -r Module04_02/requirements-S01.txt
+jupyter lab Module04_02/notebooks/S01_clinical_nlp_intro.ipynb
+```
+
+The notebook locates the project from the repository root or a folder beneath it. Google Colab users can follow its first-run installation and Google Drive setup cells, setting `GOOGLE_DRIVE_PROJECT_ROOT`.
+
+All supplied notes are synthetic. Keep the input files unchanged and use the notebook's review steps before enabling exports. Reviewed runs are saved in new directories under `Module04_02/outputs/S01_runs/<run-name>/`, with extraction results, review information, and version/input-hash evidence. Running the notebook with its default settings writes no outputs.

@@ -1,0 +1,22 @@
+language,pattern,label,canonical_hint
+en,fever,SYMPTOM,fever
+en,dry cough,SYMPTOM,cough
+en,chest pain,SYMPTOM,chest pain
+en,pneumonia,DIAGNOSIS,pneumonia
+en,amoxicillin,MEDICATION,amoxicillin
+en,chest radiograph,TEST,chest radiograph
+es,fiebre,SYMPTOM,fever
+es,tos seca,SYMPTOM,cough
+es,dolor torácico,SYMPTOM,chest pain
+es,neumonía,DIAGNOSIS,pneumonia
+es,amoxicilina,MEDICATION,amoxicillin
+es,radiografía de tórax,TEST,chest radiograph
+ca,febre,SYMPTOM,fever
+ca,dispnea,SYMPTOM,dyspnea
+ca,dolor toràcic,SYMPTOM,chest pain
+ca,cel·lulitis,DIAGNOSIS,cellulitis
+ca,captopril,MEDICATION,captopril
+ca,ecografia Doppler,TEST,doppler ultrasound
+mixed,disúria,SYMPTOM,dysuria
+mixed,urocultivo,TEST,urine culture
+mixed,cálculos biliares,DIAGNOSIS,gallstones

@@ -1,0 +1,104 @@
+{"record_id":"S01-EN-001","entity_id":"S01-EN-001-E01","start_char":20,"end_char":25,"entity":"fever","label":"SYMPTOM","assertion":"affirmed","temporality":"current"}
+{"record_id":"S01-EN-001","entity_id":"S01-EN-001-E02","start_char":32,"end_char":42,"entity":"last night","label":"TIME","assertion":"affirmed","temporality":"historical"}
+{"record_id":"S01-EN-001","entity_id":"S01-EN-001-E03","start_char":54,"end_char":62,"entity":"headache","label":"SYMPTOM","assertion":"negated","temporality":"current"}
+{"record_id":"S01-EN-001","entity_id":"S01-EN-001-E04","start_char":66,"end_char":80,"entity":"neck stiffness","label":"SYMPTOM","assertion":"negated","temporality":"current"}
+{"record_id":"S01-EN-002","entity_id":"S01-EN-002-E01","start_char":0,"end_char":19,"entity":"Shortness of breath","label":"SYMPTOM","assertion":"affirmed","temporality":"current"}
+{"record_id":"S01-EN-002","entity_id":"S01-EN-002-E02","start_char":38,"end_char":46,"entity":"two days","label":"TIME","assertion":"affirmed","temporality":"current"}
+{"record_id":"S01-EN-002","entity_id":"S01-EN-002-E03","start_char":72,"end_char":81,"entity":"dry cough","label":"SYMPTOM","assertion":"affirmed","temporality":"current"}
+{"record_id":"S01-EN-002","entity_id":"S01-EN-002-E04","start_char":97,"end_char":107,"entity":"chest pain","label":"SYMPTOM","assertion":"negated","temporality":"current"}
+{"record_id":"S01-EN-003","entity_id":"S01-EN-003-E01","start_char":30,"end_char":58,"entity":"community-acquired pneumonia","label":"DIAGNOSIS","assertion":"affirmed","temporality":"historical"}
+{"record_id":"S01-EN-003","entity_id":"S01-EN-003-E02","start_char":73,"end_char":82,"entity":"five days","label":"TIME","assertion":"affirmed","temporality":"historical"}
+{"record_id":"S01-EN-003","entity_id":"S01-EN-003-E03","start_char":86,"end_char":97,"entity":"amoxicillin","label":"MEDICATION","assertion":"affirmed","temporality":"historical"}
+{"record_id":"S01-EN-003","entity_id":"S01-EN-003-E04","start_char":111,"end_char":127,"entity":"chest radiograph","label":"TEST","assertion":"affirmed","temporality":"future"}
+{"record_id":"S01-EN-003","entity_id":"S01-EN-003-E05","start_char":142,"end_char":150,"entity":"one week","label":"TIME","assertion":"affirmed","temporality":"future"}
+{"record_id":"S01-EN-004","entity_id":"S01-EN-004-E01","start_char":11,"end_char":35,"entity":"type 2 diabetes mellitus","label":"DIAGNOSIS","assertion":"affirmed","temporality":"historical"}
+{"record_id":"S01-EN-004","entity_id":"S01-EN-004-E02","start_char":37,"end_char":50,"entity":"Blood glucose","label":"TEST","assertion":"affirmed","temporality":"current"}
+{"record_id":"S01-EN-004","entity_id":"S01-EN-004-E03","start_char":51,"end_char":56,"entity":"today","label":"TIME","assertion":"affirmed","temporality":"current"}
+{"record_id":"S01-EN-004","entity_id":"S01-EN-004-E04","start_char":75,"end_char":84,"entity":"metformin","label":"MEDICATION","assertion":"affirmed","temporality":"current"}
+{"record_id":"S01-EN-005","entity_id":"S01-EN-005-E01","start_char":0,"end_char":19,"entity":"PCR for influenza A","label":"TEST","assertion":"affirmed","temporality":"current"}
+{"record_id":"S01-EN-005","entity_id":"S01-EN-005-E02","start_char":35,"end_char":45,"entity":"mild cough","label":"SYMPTOM","assertion":"affirmed","temporality":"current"}
+{"record_id":"S01-EN-005","entity_id":"S01-EN-005-E03","start_char":60,"end_char":65,"entity":"fever","label":"SYMPTOM","assertion":"negated","temporality":"current"}
+{"record_id":"S01-EN-005","entity_id":"S01-EN-005-E04","start_char":99,"end_char":112,"entity":"last 24 hours","label":"TIME","assertion":"affirmed","temporality":"current"}
+{"record_id":"S01-EN-006","entity_id":"S01-EN-006-E01","start_char":4,"end_char":20,"entity":"chest radiograph","label":"TEST","assertion":"affirmed","temporality":"current"}
+{"record_id":"S01-EN-006","entity_id":"S01-EN-006-E02","start_char":30,"end_char":49,"entity":"focal consolidation","label":"DIAGNOSIS","assertion":"negated","temporality":"current"}
+{"record_id":"S01-EN-006","entity_id":"S01-EN-006-E03","start_char":53,"end_char":80,"entity":"small left pleural effusion","label":"DIAGNOSIS","assertion":"uncertain","temporality":"current"}
+{"record_id":"S01-EN-007","entity_id":"S01-EN-007-E01","start_char":20,"end_char":29,"entity":"ibuprofen","label":"MEDICATION","assertion":"affirmed","temporality":"historical"}
+{"record_id":"S01-EN-007","entity_id":"S01-EN-007-E02","start_char":30,"end_char":44,"entity":"three days ago","label":"TIME","assertion":"affirmed","temporality":"historical"}
+{"record_id":"S01-EN-007","entity_id":"S01-EN-007-E03","start_char":56,"end_char":62,"entity":"nausea","label":"SYMPTOM","assertion":"affirmed","temporality":"historical"}
+{"record_id":"S01-EN-007","entity_id":"S01-EN-007-E04","start_char":64,"end_char":75,"entity":"Paracetamol","label":"MEDICATION","assertion":"affirmed","temporality":"future"}
+{"record_id":"S01-EN-007","entity_id":"S01-EN-007-E05","start_char":96,"end_char":105,"entity":"knee pain","label":"SYMPTOM","assertion":"uncertain","temporality":"future"}
+{"record_id":"S01-EN-008","entity_id":"S01-EN-008-E01","start_char":7,"end_char":29,"entity":"intermittent dizzyness","label":"SYMPTOM","assertion":"affirmed","temporality":"current"}
+{"record_id":"S01-EN-008","entity_id":"S01-EN-008-E02","start_char":48,"end_char":60,"entity":"this morning","label":"TIME","assertion":"affirmed","temporality":"current"}
+{"record_id":"S01-EN-008","entity_id":"S01-EN-008-E03","start_char":65,"end_char":72,"entity":"syncope","label":"SYMPTOM","assertion":"negated","temporality":"current"}
+{"record_id":"S01-EN-008","entity_id":"S01-EN-008-E04","start_char":94,"end_char":97,"entity":"ECG","label":"TEST","assertion":"affirmed","temporality":"future"}
+{"record_id":"S01-EN-009","entity_id":"S01-EN-009-E01","start_char":25,"end_char":31,"entity":"asthma","label":"DIAGNOSIS","assertion":"affirmed","temporality":"unspecified"}
+{"record_id":"S01-EN-009","entity_id":"S01-EN-009-E02","start_char":71,"end_char":87,"entity":"asthma diagnosis","label":"DIAGNOSIS","assertion":"negated","temporality":"current"}
+{"record_id":"S01-EN-009","entity_id":"S01-EN-009-E03","start_char":89,"end_char":100,"entity":"Mild wheeze","label":"SYMPTOM","assertion":"affirmed","temporality":"current"}
+{"record_id":"S01-EN-009","entity_id":"S01-EN-009-E04","start_char":112,"end_char":117,"entity":"today","label":"TIME","assertion":"affirmed","temporality":"current"}
+{"record_id":"S01-EN-010","entity_id":"S01-EN-010-E01","start_char":0,"end_char":1,"entity":"K","label":"TEST","assertion":"affirmed","temporality":"current"}
+{"record_id":"S01-EN-010","entity_id":"S01-EN-010-E02","start_char":23,"end_char":36,"entity":"morning panel","label":"TEST","assertion":"affirmed","temporality":"current"}
+{"record_id":"S01-EN-010","entity_id":"S01-EN-010-E03","start_char":57,"end_char":65,"entity":"weakness","label":"SYMPTOM","assertion":"negated","temporality":"current"}
+{"record_id":"S01-EN-010","entity_id":"S01-EN-010-E04","start_char":80,"end_char":97,"entity":"electroylte panel","label":"TEST","assertion":"affirmed","temporality":"future"}
+{"record_id":"S01-EN-010","entity_id":"S01-EN-010-E05","start_char":113,"end_char":120,"entity":"tonight","label":"TIME","assertion":"affirmed","temporality":"future"}
+{"record_id":"S01-EN-012","entity_id":"S01-EN-012-E01","start_char":0,"end_char":8,"entity":"Migraine","label":"DIAGNOSIS","assertion":"affirmed","temporality":"historical"}
+{"record_id":"S01-EN-012","entity_id":"S01-EN-012-E02","start_char":26,"end_char":30,"entity":"2019","label":"TIME","assertion":"affirmed","temporality":"historical"}
+{"record_id":"S01-EN-012","entity_id":"S01-EN-012-E03","start_char":44,"end_char":52,"entity":"headache","label":"SYMPTOM","assertion":"negated","temporality":"current"}
+{"record_id":"S01-EN-012","entity_id":"S01-EN-012-E04","start_char":62,"end_char":67,"entity":"today","label":"TIME","assertion":"affirmed","temporality":"current"}
+{"record_id":"S01-EN-012","entity_id":"S01-EN-012-E05","start_char":69,"end_char":80,"entity":"Sumatriptan","label":"MEDICATION","assertion":"affirmed","temporality":"future"}
+{"record_id":"S01-EN-021","entity_id":"S01-EN-021-E01","start_char":0,"end_char":20,"entity":"Abdominal discomfort","label":"SYMPTOM","assertion":"affirmed","temporality":"current"}
+{"record_id":"S01-EN-021","entity_id":"S01-EN-021-E02","start_char":49,"end_char":57,"entity":"vomiting","label":"SYMPTOM","assertion":"negated","temporality":"current"}
+{"record_id":"S01-EN-021","entity_id":"S01-EN-021-E03","start_char":61,"end_char":70,"entity":"diarrhoea","label":"SYMPTOM","assertion":"negated","temporality":"current"}
+{"record_id":"S01-EN-021","entity_id":"S01-EN-021-E04","start_char":72,"end_char":81,"entity":"Gastritis","label":"DIAGNOSIS","assertion":"uncertain","temporality":"current"}
+{"record_id":"S01-EN-021","entity_id":"S01-EN-021-E05","start_char":112,"end_char":123,"entity":"breath test","label":"TEST","assertion":"affirmed","temporality":"future"}
+{"record_id":"S01-ES-001","entity_id":"S01-ES-001-E01","start_char":20,"end_char":26,"entity":"fiebre","label":"SYMPTOM","assertion":"affirmed","temporality":"current"}
+{"record_id":"S01-ES-001","entity_id":"S01-ES-001-E02","start_char":33,"end_char":39,"entity":"anoche","label":"TIME","assertion":"affirmed","temporality":"historical"}
+{"record_id":"S01-ES-001","entity_id":"S01-ES-001-E03","start_char":52,"end_char":59,"entity":"cefalea","label":"SYMPTOM","assertion":"negated","temporality":"current"}
+{"record_id":"S01-ES-001","entity_id":"S01-ES-001-E04","start_char":62,"end_char":77,"entity":"rigidez de nuca","label":"SYMPTOM","assertion":"negated","temporality":"current"}
+{"record_id":"S01-ES-004","entity_id":"S01-ES-004-E01","start_char":15,"end_char":39,"entity":"diabetes mellitus tipo 2","label":"DIAGNOSIS","assertion":"affirmed","temporality":"historical"}
+{"record_id":"S01-ES-004","entity_id":"S01-ES-004-E02","start_char":44,"end_char":52,"entity":"glucemia","label":"TEST","assertion":"affirmed","temporality":"current"}
+{"record_id":"S01-ES-004","entity_id":"S01-ES-004-E03","start_char":56,"end_char":59,"entity":"hoy","label":"TIME","assertion":"affirmed","temporality":"current"}
+{"record_id":"S01-ES-004","entity_id":"S01-ES-004-E04","start_char":93,"end_char":103,"entity":"metformina","label":"MEDICATION","assertion":"affirmed","temporality":"current"}
+{"record_id":"S01-ES-006","entity_id":"S01-ES-006-E01","start_char":3,"end_char":23,"entity":"radiografía de tórax","label":"TEST","assertion":"affirmed","temporality":"current"}
+{"record_id":"S01-ES-006","entity_id":"S01-ES-006-E02","start_char":35,"end_char":58,"entity":"consolidaciones focales","label":"DIAGNOSIS","assertion":"negated","temporality":"current"}
+{"record_id":"S01-ES-006","entity_id":"S01-ES-006-E03","start_char":82,"end_char":115,"entity":"derrame pleural izquierdo pequeño","label":"DIAGNOSIS","assertion":"uncertain","temporality":"current"}
+{"record_id":"S01-ES-008","entity_id":"S01-ES-008-E01","start_char":14,"end_char":34,"entity":"mareos intermitentes","label":"SYMPTOM","assertion":"affirmed","temporality":"current"}
+{"record_id":"S01-ES-008","entity_id":"S01-ES-008-E02","start_char":55,"end_char":66,"entity":"esta mañana","label":"TIME","assertion":"affirmed","temporality":"current"}
+{"record_id":"S01-ES-008","entity_id":"S01-ES-008-E03","start_char":85,"end_char":92,"entity":"síncope","label":"SYMPTOM","assertion":"negated","temporality":"current"}
+{"record_id":"S01-ES-008","entity_id":"S01-ES-008-E04","start_char":107,"end_char":110,"entity":"ECG","label":"TEST","assertion":"affirmed","temporality":"future"}
+{"record_id":"S01-ES-012","entity_id":"S01-ES-012-E01","start_char":3,"end_char":10,"entity":"migraña","label":"DIAGNOSIS","assertion":"affirmed","temporality":"historical"}
+{"record_id":"S01-ES-012","entity_id":"S01-ES-012-E02","start_char":32,"end_char":36,"entity":"2019","label":"TIME","assertion":"affirmed","temporality":"historical"}
+{"record_id":"S01-ES-012","entity_id":"S01-ES-012-E03","start_char":45,"end_char":48,"entity":"hoy","label":"TIME","assertion":"affirmed","temporality":"current"}
+{"record_id":"S01-ES-012","entity_id":"S01-ES-012-E04","start_char":66,"end_char":73,"entity":"cefalea","label":"SYMPTOM","assertion":"negated","temporality":"current"}
+{"record_id":"S01-ES-012","entity_id":"S01-ES-012-E05","start_char":84,"end_char":95,"entity":"sumatriptán","label":"MEDICATION","assertion":"affirmed","temporality":"future"}
+{"record_id":"S01-ES-021","entity_id":"S01-ES-021-E01","start_char":9,"end_char":30,"entity":"molestias abdominales","label":"SYMPTOM","assertion":"affirmed","temporality":"current"}
+{"record_id":"S01-ES-021","entity_id":"S01-ES-021-E02","start_char":53,"end_char":60,"entity":"vómitos","label":"SYMPTOM","assertion":"negated","temporality":"current"}
+{"record_id":"S01-ES-021","entity_id":"S01-ES-021-E03","start_char":64,"end_char":71,"entity":"diarrea","label":"SYMPTOM","assertion":"negated","temporality":"current"}
+{"record_id":"S01-ES-021","entity_id":"S01-ES-021-E04","start_char":94,"end_char":103,"entity":"gastritis","label":"DIAGNOSIS","assertion":"uncertain","temporality":"current"}
+{"record_id":"S01-ES-021","entity_id":"S01-ES-021-E05","start_char":122,"end_char":140,"entity":"prueba del aliento","label":"TEST","assertion":"affirmed","temporality":"future"}
+{"record_id":"S01-CA-001","entity_id":"S01-CA-001-E01","start_char":9,"end_char":34,"entity":"palpitacions intermitents","label":"SYMPTOM","assertion":"affirmed","temporality":"current"}
+{"record_id":"S01-CA-001","entity_id":"S01-CA-001-E02","start_char":35,"end_char":56,"entity":"des de fa una setmana","label":"TIME","assertion":"affirmed","temporality":"current"}
+{"record_id":"S01-CA-001","entity_id":"S01-CA-001-E03","start_char":64,"end_char":71,"entity":"síncope","label":"SYMPTOM","assertion":"negated","temporality":"current"}
+{"record_id":"S01-CA-001","entity_id":"S01-CA-001-E04","start_char":75,"end_char":88,"entity":"dolor toràcic","label":"SYMPTOM","assertion":"negated","temporality":"current"}
+{"record_id":"S01-CA-001","entity_id":"S01-CA-001-E05","start_char":101,"end_char":104,"entity":"ECG","label":"TEST","assertion":"affirmed","temporality":"future"}
+{"record_id":"S01-CA-001","entity_id":"S01-CA-001-E06","start_char":105,"end_char":117,"entity":"demà al matí","label":"TIME","assertion":"affirmed","temporality":"future"}
+{"record_id":"S01-CA-004","entity_id":"S01-CA-004-E01","start_char":3,"end_char":6,"entity":"TSH","label":"TEST","assertion":"affirmed","temporality":"current"}
+{"record_id":"S01-CA-004","entity_id":"S01-CA-004-E02","start_char":34,"end_char":43,"entity":"cansament","label":"SYMPTOM","assertion":"affirmed","temporality":"current"}
+{"record_id":"S01-CA-004","entity_id":"S01-CA-004-E03","start_char":70,"end_char":84,"entity":"hipotiroïdisme","label":"DIAGNOSIS","assertion":"uncertain","temporality":"current"}
+{"record_id":"S01-CA-004","entity_id":"S01-CA-004-E04","start_char":101,"end_char":110,"entity":"analítica","label":"TEST","assertion":"affirmed","temporality":"future"}
+{"record_id":"S01-CA-004","entity_id":"S01-CA-004-E05","start_char":111,"end_char":132,"entity":"d'aquí a sis setmanes","label":"TIME","assertion":"affirmed","temporality":"future"}
+{"record_id":"S01-CA-006","entity_id":"S01-CA-006-E01","start_char":3,"end_char":25,"entity":"radiografia del genoll","label":"TEST","assertion":"affirmed","temporality":"current"}
+{"record_id":"S01-CA-006","entity_id":"S01-CA-006-E02","start_char":40,"end_char":48,"entity":"fractura","label":"DIAGNOSIS","assertion":"negated","temporality":"current"}
+{"record_id":"S01-CA-006","entity_id":"S01-CA-006-E03","start_char":73,"end_char":98,"entity":"vessament articular petit","label":"DIAGNOSIS","assertion":"uncertain","temporality":"current"}
+{"record_id":"S01-MX-001","entity_id":"S01-MX-001-E01","start_char":13,"end_char":27,"entity":"dolor torácico","label":"SYMPTOM","assertion":"affirmed","temporality":"current"}
+{"record_id":"S01-MX-001","entity_id":"S01-MX-001-E02","start_char":28,"end_char":38,"entity":"desde ayer","label":"TIME","assertion":"affirmed","temporality":"current"}
+{"record_id":"S01-MX-001","entity_id":"S01-MX-001-E03","start_char":95,"end_char":100,"entity":"mareo","label":"SYMPTOM","assertion":"negated","temporality":"current"}
+{"record_id":"S01-MX-001","entity_id":"S01-MX-001-E04","start_char":116,"end_char":130,"entity":"nitroglicerina","label":"MEDICATION","assertion":"negated","temporality":"current"}
+{"record_id":"S01-MX-004","entity_id":"S01-MX-004-E01","start_char":3,"end_char":10,"entity":"glucosa","label":"TEST","assertion":"affirmed","temporality":"current"}
+{"record_id":"S01-MX-004","entity_id":"S01-MX-004-E02","start_char":36,"end_char":52,"entity":"tremolor matinal","label":"SYMPTOM","assertion":"affirmed","temporality":"current"}
+{"record_id":"S01-MX-004","entity_id":"S01-MX-004-E03","start_char":67,"end_char":75,"entity":"insulina","label":"MEDICATION","assertion":"negated","temporality":"current"}
+{"record_id":"S01-MX-004","entity_id":"S01-MX-004-E04","start_char":76,"end_char":79,"entity":"hoy","label":"TIME","assertion":"affirmed","temporality":"current"}
+{"record_id":"S01-MX-004","entity_id":"S01-MX-004-E05","start_char":94,"end_char":102,"entity":"glucèmia","label":"TEST","assertion":"affirmed","temporality":"future"}
+{"record_id":"S01-MX-004","entity_id":"S01-MX-004-E06","start_char":106,"end_char":121,"entity":"treinta minutos","label":"TIME","assertion":"affirmed","temporality":"future"}
+{"record_id":"S01-MX-005","entity_id":"S01-MX-005-E01","start_char":3,"end_char":23,"entity":"radiografia de tòrax","label":"TEST","assertion":"affirmed","temporality":"current"}
+{"record_id":"S01-MX-005","entity_id":"S01-MX-005-E02","start_char":35,"end_char":46,"entity":"infiltrados","label":"DIAGNOSIS","assertion":"negated","temporality":"current"}
+{"record_id":"S01-MX-005","entity_id":"S01-MX-005-E03","start_char":67,"end_char":90,"entity":"petit vessament pleural","label":"DIAGNOSIS","assertion":"uncertain","temporality":"current"}
