@@ -29,6 +29,7 @@ builder/
 _build/
 dist/
 *.egg-info/
+.vscode/
 
 # Notebook exports and exercise results
 output/
