@@ -98,9 +98,9 @@ replace format documentation or format-aware validation.
 
 ## Module 04: Advanced Topics in AI for Healthcare
 
-Teaching materials for thematic block 2, in UIC's master's programme **Bioinformatics & AI in Health**. The current session connects clinical text inspection with tokenization, phrase extraction, assertion handling, and evaluation. Students make one phrase-pattern edit, measure its effect, and explain an error that requires human review.
+Teaching materials for thematic block 2, in UIC's master's programme **Bioinformatics & AI in Health**. The sessions connect clinical text inspection, scientific literature screening, and medical concept extraction with evaluation and source-based review. Students compare rules, learned biomedical models, and local language-model readings, then check their results against the original text.
 
-This block is growing. Session 1 is available so far.
+This block is growing. Sessions 1–3 and the H04 assignment are available so far.
 
 ### Module map
 
@@ -113,23 +113,47 @@ This block is growing. Session 1 is available so far.
 | Start here | What it contains |
 |---|---|
 | [Session 1 notebook](Module04_02/notebooks/S01_clinical_nlp_intro.ipynb) | Inspect clinical fragments, tokenize and segment sentences with spaCy, extract phrases, assign affirmed/negated/uncertain assertions, and evaluate exact spans. Includes a guided comparison of phrase coverage and assertion scope, error analysis, and reviewed exports. |
-| [Clinical fragments](Module04_02/data/S01_clinical_fragments.jsonl) | 96 synthetic notes: 48 English, 24 Spanish, 12 Catalan, and 12 mixed-language records. |
-| [Visible reference annotations](Module04_02/data/S01_gold_visible.jsonl) | Reference entity spans and assertions for evaluation. Only annotated records are scored; unannotated items are not negatives. |
-| [Seed lexicon](Module04_02/data/S01_seed_lexicon.csv) | Language-specific phrases, entity labels, and canonical hints for the extraction baseline. |
-| [Notebook helpers](Module04_02/notebooks/utils/) | Supplied functions for input and offset validation, extraction, assertion checks, evaluation, review queues, and reproducible exports. |
+| [Session 2 notebook](Module04_02/notebooks/S02_scientific_text_mining.ipynb) | Compare a lexical screener with TF-IDF/logistic regression, evaluate validation predictions, inspect influential terms, and rank evidence sentences. Ask local Qwen for population, result, and limitation quotations, then verify their source offsets and applicability. |
+| [Session 3 notebook](Module04_02/notebooks/S03_medical_report_concepts.ipynb) | Validate identifier replacements, extract multilingual concepts, compare a dictionary with a pretrained biomedical model, and inspect disease mappings. Refine assertion, temporality, and experiencer rules, evaluate their effects, and check Qwen's readings against source evidence. |
+| [H04 assignment](Module04_02/assignment/home_assignment.md) and [starter notebook](Module04_02/assignment/H04_clinical_nlp.ipynb) | Investigate mortality or survival evidence in hospitalised adults with community-acquired pneumonia and assemble a subject-level cohort proposal for review. Submit an executed notebook, `AI_usage.md`, `literature_evidence.tsv`, `candidate_cohort.tsv`, and `ollama_runs.json` in one ZIP. |
+| [Assignment data](Module04_02/assignment/data/) and [data dictionary](Module04_02/assignment/data/data_dictionary.md) | Fictional teaching corpus of 72 abstracts and 48 linked reports for 16 subjects, with fixed partitions, provisional labels, concept aliases, selected clinical annotations, and source checksums. |
+| [AI-use template](Module04_02/assignment/AI_usage_template.md) | Document assistance used for the assignment and the independent checks performed. |
+| [Session 1 clinical fragments](Module04_02/data/S01_clinical_fragments.jsonl) | 96 synthetic notes: 48 English, 24 Spanish, 12 Catalan, and 12 mixed-language records. |
+| [Session 1 visible reference annotations](Module04_02/data/S01_gold_visible.jsonl) | Reference entity spans and assertions for evaluation. Only annotated records are scored; unannotated items are not negatives. |
+| [Session 1 seed lexicon](Module04_02/data/S01_seed_lexicon.csv) | Language-specific phrases, entity labels, and canonical hints for the extraction baseline. |
+| [Session 1 helpers](Module04_02/notebooks/utils/) | Supplied functions for input and offset validation, extraction, assertion checks, evaluation, review queues, and reproducible exports. |
+| [Session 2 articles](Module04_02/data/S02_articles.jsonl) and [retrieval provenance](Module04_02/data/S02_article_provenance.csv) | Snapshot of 240 licensed English abstracts across four query families, with article-level source and licence metadata and the retrieval queries. |
+| [Session 2 concept queries](Module04_02/data/S02_concept_queries.csv) | Multilingual aliases, English query terms, and ambiguity notes for the screening and passage-ranking exercises. |
+| [Session 2 relevance labels](Module04_02/data/S02_relevance_gold_visible.csv) and [evidence annotations](Module04_02/data/S02_evidence_gold_visible.jsonl) | Provisional relevance labels for 48 training and 16 validation articles, plus 24 sentence anchors for optional exact-source agreement checks. The remaining 176 articles have no supplied relevance label. |
+| [Session 3 medical reports](Module04_02/data/S03_medical_reports.jsonl) and [data dictionary](Module04_02/data/S03_data_dictionary.md) | 96 synthetic reports linked into 24 subject threads, each containing a progress note, laboratory interpretation, imaging fragment, and discharge summary. Includes English, Spanish, Catalan, and mixed-language text with invented identifiers. |
+| [Session 3 concept dictionary](Module04_02/data/S03_concept_dictionary.csv) | Multilingual aliases, entity types, and teaching concept IDs. These IDs are local instructional vocabulary, not clinical terminology codes. |
+| [Session 3 clinical annotations](Module04_02/data/S03_gold_visible.jsonl) and [identifier annotations](Module04_02/data/S03_deid_gold_visible.jsonl) | 180 clinical mentions and 72 identifier mentions across 24 reports, with original-text offsets and contextual attributes or replacement tokens. |
+| [Session 3 generation manifest](Module04_02/data/S03_generation_manifest.json) | Dataset version, generation details, counts, distributions, and file hashes. |
 | [Session 1 requirements](Module04_02/requirements-S01.txt) | Pinned dependencies for the local notebook environment. |
+| [Sessions 2–3 requirements](Module04_02/requirements-S02-S03.txt) | Shared Python 3.10 CPU environment for scientific text mining, biomedical extraction, and the H04 assignment. |
 
-The session uses blank spaCy pipelines with tokenizers and sentence segmentation, plus phrase-matching rules. No trained clinical NER model is required. The exercises examine incomplete phrase coverage and negation-scope errors; students must check extracted rows against the original text.
+Session 1 uses blank spaCy pipelines with tokenizers and sentence segmentation, plus phrase-matching rules. Sessions 2–3 add learned screening, biomedical extraction, and local Qwen comparisons. Throughout the block, students distinguish exact source alignment from correct scientific or clinical interpretation.
 
 ### Software requirements for Module04_02
 
-Install the Session 1 dependencies in your course Python environment. From the repository root:
+For Session 1, install its dependencies in your course Python environment. From the repository root:
 
 ```bash
 python -m pip install -r Module04_02/requirements-S01.txt
 jupyter lab Module04_02/notebooks/S01_clinical_nlp_intro.ipynb
 ```
 
-The notebook locates the project from the repository root or a folder beneath it. Google Colab users can follow its first-run installation and Google Drive setup cells, setting `GOOGLE_DRIVE_PROJECT_ROOT`.
+For Sessions 2–3 and H04, use the separate shared **Python 3.10** environment and its requirements file. With that environment active, run from the repository root:
 
-All supplied notes are synthetic. Keep the input files unchanged and use the notebook's review steps before enabling exports. Reviewed runs are saved in new directories under `Module04_02/outputs/S01_runs/<run-name>/`, with extraction results, review information, and version/input-hash evidence. Running the notebook with its default settings writes no outputs.
+```bash
+python -m pip install -r Module04_02/requirements-S02-S03.txt
+jupyter lab Module04_02/notebooks/S02_scientific_text_mining.ipynb
+```
+
+Use the same environment for the Session 3 and assignment notebooks. Prepare the biomedical model and any disease-linking weights before class: Session 3 supports HunFlair2 or the SciSpaCy BC5CDR alternative supplied by the shared requirements. The BC5CDR demonstration in Session 2 is optional. For H04, open the notebook from `Module04_02/assignment/` or set its `ROOT` to that folder.
+
+The local language-model exercises use Ollama with `qwen3:1.7b` or the lighter `qwen3:0.6b`, running before the inference cells. Follow each notebook's Google Drive and data-path settings for Colab. A hosted Colab runtime cannot reach your laptop's Ollama through its own loopback address; use a local runtime or run inference locally and import your saved requests and raw responses as described in the notebooks.
+
+The Session 1 and Session 3 clinical texts and all H04 corpora are synthetic; Session 2 uses published abstracts with source and licence metadata. Keep the supplied inputs unchanged and retain original-text offsets when checking extracted evidence.
+
+For Session 1, complete the review steps before enabling exports. Reviewed runs are saved in new directories under `Module04_02/outputs/S01_runs/<run-name>/`, with extraction results, review information, and version/input-hash evidence. Running Session 1 with its default settings writes no outputs.
