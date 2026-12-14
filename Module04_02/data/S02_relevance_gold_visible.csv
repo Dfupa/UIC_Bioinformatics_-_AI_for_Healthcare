@@ -1,0 +1,65 @@
+article_id,concept_id,relevance_label,split,rationale,review_status
+S02-CAP-011,CAP,relevant,train,Review substantially addresses evidence and translational limits in human bacterial pneumonia.,ai_drafted_pending_instructor_review
+S02-CAP-015,CAP,relevant,train,Adult ICU cohort reports ventilation factors and mortality in severe pneumonia.,ai_drafted_pending_instructor_review
+S02-CAP-016,CAP,relevant,train,Review focuses on severe community-acquired pneumonia and immune monitoring.,ai_drafted_pending_instructor_review
+S02-CAP-023,CAP,relevant,train,Adult ICU cohort directly compares outcomes for RSV and influenza pneumonia.,ai_drafted_pending_instructor_review
+S02-CAP-035,CAP,relevant,train,Review addresses ARDS arising from hospital- or ventilator-associated pneumonia.,ai_drafted_pending_instructor_review
+S02-CAP-038,CAP,relevant,train,Human cohort evaluates biomarkers for sepsis secondary to severe pneumonia.,ai_drafted_pending_instructor_review
+S02-CAP-046,CAP,relevant,validation,Adult severe-CAP cohort evaluates pneumonia-panel effects on antibiotic decisions.,ai_drafted_pending_instructor_review
+S02-CAP-054,CAP,relevant,validation,Adult CAP cohort reports vaccination status and clinical outcomes.,ai_drafted_pending_instructor_review
+S02-CAP-002,CAP,not_relevant,train,Primary focus is coronary bypass prognosis; pneumonia is not the evidence target.,ai_drafted_pending_instructor_review
+S02-CAP-004,CAP,not_relevant,train,Primary focus is general geriatric readmission rather than pneumonia evidence.,ai_drafted_pending_instructor_review
+S02-CAP-012,CAP,not_relevant,train,Primary focus is breast-cancer hospitalization rather than pneumonia.,ai_drafted_pending_instructor_review
+S02-CAP-019,CAP,not_relevant,train,Primary focus is pancreatitis managed at home.,ai_drafted_pending_instructor_review
+S02-CAP-027,CAP,not_relevant,train,"Primary focus is tuberculosis image classification, not pneumonia screening evidence.",ai_drafted_pending_instructor_review
+S02-CAP-039,CAP,not_relevant,train,Primary focus is post-stroke cricopharyngeal intervention.,ai_drafted_pending_instructor_review
+S02-CAP-042,CAP,not_relevant,validation,Veterinary equine pneumonia is outside the human evidence question.,ai_drafted_pending_instructor_review
+S02-CAP-047,CAP,not_relevant,validation,Veterinary lamb microbiome evidence is outside the human evidence question.,ai_drafted_pending_instructor_review
+S02-COUGH-006,COUGH,relevant,train,Adult randomized-trial protocol makes chronic-cough frequency a primary outcome.,ai_drafted_pending_instructor_review
+S02-COUGH-009,COUGH,relevant,train,"Clinical case centers on chronic cough, antitussive use, and respiratory management.",ai_drafted_pending_instructor_review
+S02-COUGH-010,COUGH,relevant,train,Human case-finding study evaluates cough as a trigger for diagnostic spirometry.,ai_drafted_pending_instructor_review
+S02-COUGH-019,COUGH,relevant,train,Occupational cohort quantifies chronic respiratory symptoms including morning cough.,ai_drafted_pending_instructor_review
+S02-COUGH-022,COUGH,relevant,train,Human dose study directly measures pharmacological suppression of the cough reflex.,ai_drafted_pending_instructor_review
+S02-COUGH-036,COUGH,relevant,train,Human observational study quantifies air-pollution associations with cough frequency.,ai_drafted_pending_instructor_review
+S02-COUGH-052,COUGH,relevant,validation,Systematic review quantifies chronic cough among people exposed to cement emissions.,ai_drafted_pending_instructor_review
+S02-COUGH-057,COUGH,relevant,validation,Experimental and small human studies directly evaluate cough hypersensitivity and treatment.,ai_drafted_pending_instructor_review
+S02-COUGH-016,COUGH,not_relevant,train,Review concerns pharmacogenomic adverse reactions in hypertension.,ai_drafted_pending_instructor_review
+S02-COUGH-023,COUGH,not_relevant,train,"Primary focus is proton radiotherapy for lung cancer, not cough.",ai_drafted_pending_instructor_review
+S02-COUGH-026,COUGH,not_relevant,train,"Primary focus is pulmonary-embolism markers, not cough assessment.",ai_drafted_pending_instructor_review
+S02-COUGH-028,COUGH,not_relevant,train,Laboratory immunopeptidomics study does not evaluate human cough.,ai_drafted_pending_instructor_review
+S02-COUGH-029,COUGH,not_relevant,train,Cardiac-ablation equipment alerts are unrelated to cough evidence.,ai_drafted_pending_instructor_review
+S02-COUGH-031,COUGH,not_relevant,train,Study concerns urinary incontinence rather than cough.,ai_drafted_pending_instructor_review
+S02-COUGH-034,COUGH,not_relevant,validation,Peripartum cardiomyopathy case does not evaluate cough.,ai_drafted_pending_instructor_review
+S02-COUGH-056,COUGH,not_relevant,validation,Adrenal-lymphoma imaging case does not evaluate cough.,ai_drafted_pending_instructor_review
+S02-CHEST-005,CHEST,relevant,train,Human study evaluates biomarkers and outcomes in patients with acute chest pain.,ai_drafted_pending_instructor_review
+S02-CHEST-021,CHEST,relevant,train,Adult ED cohort evaluates HEART scores in acute non-traumatic chest pain.,ai_drafted_pending_instructor_review
+S02-CHEST-022,CHEST,relevant,train,Prehospital cohort characterizes undifferentiated chest pain and a prediction model.,ai_drafted_pending_instructor_review
+S02-CHEST-023,CHEST,relevant,train,ED study directly evaluates chest-pain risk stratification with EDACS.,ai_drafted_pending_instructor_review
+S02-CHEST-029,CHEST,relevant,train,NSTEMI cohort examines outcomes when chest discomfort is absent.,ai_drafted_pending_instructor_review
+S02-CHEST-038,CHEST,relevant,train,Prospective adult chest-pain cohort compares prehospital troponin and risk scores.,ai_drafted_pending_instructor_review
+S02-CHEST-043,CHEST,relevant,validation,Multicenter ED cohort reports 30-day outcomes after low-risk HEART classification.,ai_drafted_pending_instructor_review
+S02-CHEST-052,CHEST,relevant,validation,Randomized trial evaluates targeted management in chest pain without obstructive disease.,ai_drafted_pending_instructor_review
+S02-CHEST-004,CHEST,not_relevant,train,Traumatic diaphragm rupture is outside non-traumatic chest-pain screening.,ai_drafted_pending_instructor_review
+S02-CHEST-009,CHEST,not_relevant,train,Abdominal-pregnancy management is unrelated to chest-pain evaluation.,ai_drafted_pending_instructor_review
+S02-CHEST-017,CHEST,not_relevant,train,Cancer-incidence study does not evaluate chest pain.,ai_drafted_pending_instructor_review
+S02-CHEST-019,CHEST,not_relevant,train,Disseminated melioidosis case is not a chest-pain evaluation study.,ai_drafted_pending_instructor_review
+S02-CHEST-020,CHEST,not_relevant,train,Functional-neurological case focuses seizures and hemoptysis rather than chest pain.,ai_drafted_pending_instructor_review
+S02-CHEST-024,CHEST,not_relevant,train,Breast-reconstruction complication review does not screen acute chest pain.,ai_drafted_pending_instructor_review
+S02-CHEST-050,CHEST,not_relevant,validation,Dermal-sarcoma metastasis report does not evaluate chest pain.,ai_drafted_pending_instructor_review
+S02-CHEST-058,CHEST,not_relevant,validation,Pleural-tumor imaging report does not evaluate acute chest pain.,ai_drafted_pending_instructor_review
+S02-FEVER-005,FEVER,relevant,train,Pediatric clinical cohort reports fever as an initial meningitis presentation.,ai_drafted_pending_instructor_review
+S02-FEVER-008,FEVER,relevant,train,Clinical cohort quantifies fever among presenting symptoms of fulminant myocarditis.,ai_drafted_pending_instructor_review
+S02-FEVER-014,FEVER,relevant,train,Human case explicitly concerns fever without an apparent source.,ai_drafted_pending_instructor_review
+S02-FEVER-017,FEVER,relevant,train,Human bloodstream-infection case presents with fever and chills.,ai_drafted_pending_instructor_review
+S02-FEVER-025,FEVER,relevant,train,Human neurological-infection case includes fever in the diagnostic presentation.,ai_drafted_pending_instructor_review
+S02-FEVER-036,FEVER,relevant,train,Adult device-infection cohort evaluates fever as a systemic-infection correlate.,ai_drafted_pending_instructor_review
+S02-FEVER-048,FEVER,relevant,validation,Clinical study addresses fever overlap between infection and cytokine-release syndrome.,ai_drafted_pending_instructor_review
+S02-FEVER-055,FEVER,relevant,validation,Clinical cohort reports fever as a predictor of complicated appendicitis.,ai_drafted_pending_instructor_review
+S02-FEVER-002,FEVER,not_relevant,train,African swine fever surveillance is veterinary and does not study human fever.,ai_drafted_pending_instructor_review
+S02-FEVER-003,FEVER,not_relevant,train,Pig-industry review uses a disease name rather than human clinical fever.,ai_drafted_pending_instructor_review
+S02-FEVER-010,FEVER,not_relevant,train,Veterinary viral qPCR study does not concern human fever.,ai_drafted_pending_instructor_review
+S02-FEVER-012,FEVER,not_relevant,train,"The phrase play fever is behavioral, not a clinical fever finding.",ai_drafted_pending_instructor_review
+S02-FEVER-013,FEVER,not_relevant,train,African swine fever control is veterinary evidence.,ai_drafted_pending_instructor_review
+S02-FEVER-028,FEVER,not_relevant,train,Milk fever in dairy cows is metabolic veterinary evidence.,ai_drafted_pending_instructor_review
+S02-FEVER-029,FEVER,not_relevant,validation,African swine fever ELISA development is veterinary evidence.,ai_drafted_pending_instructor_review
+S02-FEVER-030,FEVER,not_relevant,validation,"Bovine ephemeral fever is a cattle disease, outside human clinical fever.",ai_drafted_pending_instructor_review

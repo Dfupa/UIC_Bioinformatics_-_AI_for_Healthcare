@@ -1,0 +1,70 @@
+{
+  "content_version": "1.0",
+  "counts": {
+    "clinical_visible_annotations": 180,
+    "concept_aliases": 200,
+    "identifier_visible_annotations": 72,
+    "reports": 96,
+    "subjects": 24
+  },
+  "created": "2026-09-30",
+  "generator": "build_S03_data.py",
+  "generator_sha256": "60c1b02979478b2dfc2c1ab542e4c4308090f49f93bae2ab0c501e464e08fdf7",
+  "language_counts": {
+    "ca": 12,
+    "en": 48,
+    "es": 24,
+    "mixed": 12
+  },
+  "report_type_counts": {
+    "discharge_summary": 24,
+    "imaging_fragment": 24,
+    "lab_interpretation": 24,
+    "progress_note": 24
+  },
+  "sha256": {
+    "S03_concept_dictionary.csv": "18e113531f2bebc855cbfe0a04fd5c11aaedd6169a6b30c7cc540d4ed1b25d43",
+    "S03_deid_gold_visible.jsonl": "adc6125f18d789de475aa7a7d7e24af77dd74fba9e45b7618a80a9495d57eac8",
+    "S03_gold_visible.jsonl": "deee7db4094c16021734fe407f858edb212c7d2d4bdb4ed527bad70ee1ee8ee3",
+    "S03_medical_reports.jsonl": "922033309bd7bdb96ea30b512f90dba1e8e15b986bfd4f428917cb58c7949c5e"
+  },
+  "visible_language_counts": {
+    "ca": 3,
+    "en": 12,
+    "es": 6,
+    "mixed": 3
+  },
+  "visible_report_ids": [
+    "S03-EN-01-PROG",
+    "S03-EN-02-LAB",
+    "S03-EN-03-IMG",
+    "S03-EN-04-DIS",
+    "S03-EN-05-PROG",
+    "S03-EN-06-LAB",
+    "S03-EN-07-IMG",
+    "S03-EN-08-DIS",
+    "S03-EN-09-PROG",
+    "S03-EN-10-LAB",
+    "S03-EN-11-IMG",
+    "S03-EN-12-DIS",
+    "S03-ES-01-PROG",
+    "S03-ES-02-LAB",
+    "S03-ES-03-IMG",
+    "S03-ES-04-DIS",
+    "S03-ES-05-PROG",
+    "S03-ES-06-LAB",
+    "S03-CA-01-IMG",
+    "S03-CA-02-DIS",
+    "S03-CA-03-PROG",
+    "S03-MX-01-LAB",
+    "S03-MX-02-IMG",
+    "S03-MX-03-DIS"
+  ],
+  "visible_report_type_counts": {
+    "discharge_summary": 6,
+    "imaging_fragment": 6,
+    "lab_interpretation": 6,
+    "progress_note": 6
+  },
+  "wholly_synthetic": true
+}

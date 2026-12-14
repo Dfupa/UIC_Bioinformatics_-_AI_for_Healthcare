@@ -1,0 +1,201 @@
+concept_id,entity_type,canonical_label,language,alias,review_status
+D001,DIAGNOSIS,community-acquired pneumonia,en,community-acquired pneumonia,candidate_editorial_review
+D002,DIAGNOSIS,acute coronary syndrome,en,acute coronary syndrome,candidate_editorial_review
+D003,DIAGNOSIS,type 2 diabetes mellitus,en,type 2 diabetes mellitus,candidate_editorial_review
+D004,DIAGNOSIS,lower urinary tract infection,en,lower UTI,candidate_editorial_review
+D005,DIAGNOSIS,iron deficiency anaemia,en,iron-deficiency anaemia,candidate_editorial_review
+D006,DIAGNOSIS,asthma,en,asthma,candidate_editorial_review
+D007,DIAGNOSIS,acute appendicitis,en,acute appendicitis,candidate_editorial_review
+D008,DIAGNOSIS,hyperthyroidism,en,hyperthyroidism,candidate_editorial_review
+D009,DIAGNOSIS,heart failure,en,decompensated heart failure,candidate_editorial_review
+D010,DIAGNOSIS,migraine without aura,en,migraine without aura,candidate_editorial_review
+D011,DIAGNOSIS,distal radius fracture,en,distal radius fracture,candidate_editorial_review
+D012,DIAGNOSIS,acute ischaemic stroke,en,acute ischaemic stroke,candidate_editorial_review
+D101,DIAGNOSIS,neumonía adquirida en la comunidad,es,neumonía adquirida en la comunidad,pending_fluent_review
+D102,DIAGNOSIS,infección urinaria baja,es,ITU baja,pending_fluent_review
+D103,DIAGNOSIS,anemia ferropénica,es,anemia ferropénica,pending_fluent_review
+D104,DIAGNOSIS,migraña sin aura,es,migraña sin aura,pending_fluent_review
+D105,DIAGNOSIS,hipertiroidismo,es,hipertiroidismo,pending_fluent_review
+D106,DIAGNOSIS,fractura distal de radio,es,fractura distal de radio,pending_fluent_review
+D201,DIAGNOSIS,asma,ca,asma,pending_fluent_review
+D202,DIAGNOSIS,insuficiència cardíaca,ca,insuficiència cardíaca descompensada,pending_fluent_review
+D203,DIAGNOSIS,apendicitis aguda,ca,apendicitis aguda,pending_fluent_review
+D301,DIAGNOSIS,community-acquired pneumonia,mixed,pneumonia adquirida en la comunidad,pending_fluent_review
+D302,DIAGNOSIS,acute ischaemic stroke,mixed,ictus isquèmic agudo,pending_fluent_review
+D303,DIAGNOSIS,type 2 diabetes mellitus,mixed,diabetis mellitus tipo 2,pending_fluent_review
+D900,DIAGNOSIS,type 2 diabetes mellitus,en,type 2 diabetes,candidate_editorial_review
+D901,DIAGNOSIS,type 2 diabetes mellitus,es,diabetes tipo 2,pending_fluent_review
+D902,DIAGNOSIS,type 2 diabetes mellitus,ca,diabetis tipus 2,pending_fluent_review
+D903,DIAGNOSIS,type 2 diabetes mellitus,mixed,diabetes tipus 2,pending_fluent_review
+L001,LAB_FINDING,raised C-reactive protein,en,CRP 38,candidate_editorial_review
+L002,LAB_FINDING,normal troponin,en,troponin 4,candidate_editorial_review
+L003,LAB_FINDING,high glycated haemoglobin,en,HbA1c 8.1%,candidate_editorial_review
+L004,LAB_FINDING,positive nitrites,en,positive nitrites,candidate_editorial_review
+L005,LAB_FINDING,low haemoglobin,en,Hb 9.4,candidate_editorial_review
+L006,LAB_FINDING,reversible airflow obstruction,en,12% FEV1 reversibility,candidate_editorial_review
+L007,LAB_FINDING,raised white-cell count,en,WBC 14.2,candidate_editorial_review
+L008,LAB_FINDING,suppressed thyroid-stimulating hormone,en,TSH <0.01,candidate_editorial_review
+L009,LAB_FINDING,raised natriuretic peptide,en,NT-proBNP 1800,candidate_editorial_review
+L010,LAB_FINDING,normal inflammatory markers,en,normal inflammatory markers,candidate_editorial_review
+L011,LAB_FINDING,normal C-reactive protein,en,CRP 2.1,candidate_editorial_review
+L012,LAB_FINDING,normal coagulation screen,en,INR 1.0,candidate_editorial_review
+L101,LAB_FINDING,proteína C reactiva elevada,es,PCR 42,pending_fluent_review
+L102,LAB_FINDING,leucocituria,es,leucocitos 75/campo,pending_fluent_review
+L103,LAB_FINDING,hemoglobina baja,es,"Hb 9,1",pending_fluent_review
+L104,LAB_FINDING,marcadores inflamatorios normales,es,marcadores inflamatorios normales,pending_fluent_review
+L105,LAB_FINDING,tirotropina suprimida,es,"TSH <0,01",pending_fluent_review
+L106,LAB_FINDING,proteína C reactiva normal,es,"PCR 2,4",pending_fluent_review
+L201,LAB_FINDING,obstrucció reversible,ca,reversibilitat del FEV1 del 13%,pending_fluent_review
+L202,LAB_FINDING,pèptid natriurètic elevat,ca,NT-proBNP 1650,pending_fluent_review
+L203,LAB_FINDING,leucocitosi,ca,"leucòcits 14,8",pending_fluent_review
+L301,LAB_FINDING,raised C-reactive protein,mixed,PCR 36,pending_fluent_review
+L302,LAB_FINDING,normal coagulation screen,mixed,"INR 1,0",pending_fluent_review
+L303,LAB_FINDING,high glycated haemoglobin,mixed,"HbA1c 8,4%",pending_fluent_review
+R001,TREATMENT,amoxicillin,en,oral amoxicillin,candidate_editorial_review
+R002,TREATMENT,aspirin,en,aspirin,candidate_editorial_review
+R003,TREATMENT,metformin,en,metformin,candidate_editorial_review
+R004,TREATMENT,nitrofurantoin,en,nitrofurantoin,candidate_editorial_review
+R005,TREATMENT,oral iron,en,oral ferrous sulfate,candidate_editorial_review
+R006,TREATMENT,salbutamol inhaler,en,salbutamol inhaler,candidate_editorial_review
+R007,TREATMENT,laparoscopic appendicectomy,en,laparoscopic appendicectomy,candidate_editorial_review
+R008,TREATMENT,carbimazole,en,carbimazole,candidate_editorial_review
+R009,TREATMENT,furosemide,en,IV furosemide,candidate_editorial_review
+R010,TREATMENT,sumatriptan,en,sumatriptan,candidate_editorial_review
+R011,TREATMENT,wrist splint,en,removable wrist splint,candidate_editorial_review
+R012,TREATMENT,thrombolysis,en,IV thrombolysis,candidate_editorial_review
+R101,TREATMENT,amoxicilina-clavulánico,es,amoxicilina-clavulánico,pending_fluent_review
+R102,TREATMENT,fosfomicina,es,fosfomicina,pending_fluent_review
+R103,TREATMENT,hierro oral,es,hierro oral,pending_fluent_review
+R104,TREATMENT,sumatriptán,es,sumatriptán,pending_fluent_review
+R105,TREATMENT,carbimazol,es,carbimazol,pending_fluent_review
+R106,TREATMENT,férula de muñeca,es,férula antebraquial,pending_fluent_review
+R201,TREATMENT,inhalador de salbutamol,ca,inhalador de salbutamol,pending_fluent_review
+R202,TREATMENT,furosemida,ca,furosemida IV,pending_fluent_review
+R203,TREATMENT,apendicectomia laparoscòpica,ca,apendicectomia laparoscòpica,pending_fluent_review
+R301,TREATMENT,amoxicillin,mixed,amoxicil·lina oral,pending_fluent_review
+R302,TREATMENT,thrombolysis,mixed,trombòlisi IV,pending_fluent_review
+R303,TREATMENT,metformin,mixed,metformina,pending_fluent_review
+S001,SYMPTOM,productive cough,en,productive cough,candidate_editorial_review
+S002,SYMPTOM,fever,en,low-grade fever,candidate_editorial_review
+S003,SYMPTOM,dyspnoea,en,dyspnoea,candidate_editorial_review
+S004,SYMPTOM,retrosternal chest pain,en,retrosternal chest pain,candidate_editorial_review
+S005,SYMPTOM,nausea,en,mild nausea,candidate_editorial_review
+S006,SYMPTOM,syncope,en,syncope,candidate_editorial_review
+S007,SYMPTOM,polyuria,en,polyuria,candidate_editorial_review
+S008,SYMPTOM,fatigue,en,fatigue,candidate_editorial_review
+S009,SYMPTOM,weight loss,en,weight loss,candidate_editorial_review
+S010,SYMPTOM,dysuria,en,dysuria,candidate_editorial_review
+S011,SYMPTOM,urinary frequency,en,urinary frequency,candidate_editorial_review
+S012,SYMPTOM,flank pain,en,flank pain,candidate_editorial_review
+S013,SYMPTOM,exertional fatigue,en,exertional fatigue,candidate_editorial_review
+S014,SYMPTOM,dizziness,en,intermittent dizziness,candidate_editorial_review
+S015,SYMPTOM,melena,en,melena,candidate_editorial_review
+S016,SYMPTOM,wheeze,en,episodic wheeze,candidate_editorial_review
+S017,SYMPTOM,night cough,en,nocturnal cough,candidate_editorial_review
+S018,SYMPTOM,fever,en,fever,candidate_editorial_review
+S019,SYMPTOM,right lower-quadrant pain,en,right lower-quadrant pain,candidate_editorial_review
+S020,SYMPTOM,vomiting,en,two episodes of vomiting,candidate_editorial_review
+S021,SYMPTOM,diarrhoea,en,diarrhoea,candidate_editorial_review
+S022,SYMPTOM,heat intolerance,en,heat intolerance,candidate_editorial_review
+S023,SYMPTOM,palpitations,en,palpitations,candidate_editorial_review
+S024,SYMPTOM,neck pain,en,neck pain,candidate_editorial_review
+S025,SYMPTOM,orthopnoea,en,orthopnoea,candidate_editorial_review
+S026,SYMPTOM,ankle oedema,en,bilateral ankle oedema,candidate_editorial_review
+S027,SYMPTOM,chest pain,en,chest pain,candidate_editorial_review
+S028,SYMPTOM,unilateral headache,en,unilateral throbbing headache,candidate_editorial_review
+S029,SYMPTOM,photophobia,en,photophobia,candidate_editorial_review
+S030,SYMPTOM,focal weakness,en,focal weakness,candidate_editorial_review
+S031,SYMPTOM,wrist pain,en,left wrist pain,candidate_editorial_review
+S032,SYMPTOM,wrist swelling,en,wrist swelling,candidate_editorial_review
+S033,SYMPTOM,finger numbness,en,finger numbness,candidate_editorial_review
+S034,SYMPTOM,facial droop,en,right facial droop,candidate_editorial_review
+S035,SYMPTOM,dysarthria,en,sudden dysarthria,candidate_editorial_review
+S036,SYMPTOM,seizure,en,seizure,candidate_editorial_review
+S101,SYMPTOM,tos productiva,es,tos productiva desde hace cuatro días,pending_fluent_review
+S102,SYMPTOM,fiebre,es,febrícula nocturna,pending_fluent_review
+S103,SYMPTOM,disnea,es,disnea en reposo,pending_fluent_review
+S104,SYMPTOM,escozor al orinar,es,escozor al orinar,pending_fluent_review
+S105,SYMPTOM,polaquiuria,es,polaquiuria,pending_fluent_review
+S106,SYMPTOM,dolor lumbar,es,dolor lumbar,pending_fluent_review
+S107,SYMPTOM,cansancio,es,cansancio al subir escaleras,pending_fluent_review
+S108,SYMPTOM,mareo,es,mareos ocasionales,pending_fluent_review
+S109,SYMPTOM,sangrado visible,es,sangrado visible,pending_fluent_review
+S110,SYMPTOM,cefalea pulsátil,es,cefalea pulsátil unilateral,pending_fluent_review
+S111,SYMPTOM,fotofobia,es,fotofobia intensa,pending_fluent_review
+S112,SYMPTOM,debilidad focal,es,debilidad focal,pending_fluent_review
+S113,SYMPTOM,intolerancia al calor,es,intolerancia al calor,pending_fluent_review
+S114,SYMPTOM,palpitaciones,es,palpitaciones intermitentes,pending_fluent_review
+S115,SYMPTOM,dolor cervical,es,dolor cervical,pending_fluent_review
+S116,SYMPTOM,dolor de muñeca,es,dolor en muñeca derecha,pending_fluent_review
+S117,SYMPTOM,hinchazón de muñeca,es,hinchazón moderada,pending_fluent_review
+S118,SYMPTOM,hormigueo digital,es,hormigueo en los dedos,pending_fluent_review
+S201,SYMPTOM,sibilàncies,ca,sibilàncies episòdiques,pending_fluent_review
+S202,SYMPTOM,tos nocturna,ca,tos nocturna,pending_fluent_review
+S203,SYMPTOM,febre,ca,febre,pending_fluent_review
+S204,SYMPTOM,ortopnea,ca,ortopnea de dues nits,pending_fluent_review
+S205,SYMPTOM,edema de turmells,ca,edema bilateral de turmells,pending_fluent_review
+S206,SYMPTOM,dolor toràcic,ca,dolor toràcic,pending_fluent_review
+S207,SYMPTOM,dolor a la fossa ilíaca dreta,ca,dolor a la fossa ilíaca dreta,pending_fluent_review
+S208,SYMPTOM,vòmits,ca,dos vòmits,pending_fluent_review
+S209,SYMPTOM,diarrea,ca,diarrea,pending_fluent_review
+S301,SYMPTOM,cough,mixed,tos seca persistent,pending_fluent_review
+S302,SYMPTOM,fever,mixed,febrícula por la noche,pending_fluent_review
+S303,SYMPTOM,dyspnoea,mixed,dispnea en repòs,pending_fluent_review
+S304,SYMPTOM,facial droop,mixed,desviación de la comissura,pending_fluent_review
+S305,SYMPTOM,dysarthria,mixed,disàrtria sobtada,pending_fluent_review
+S306,SYMPTOM,seizure,mixed,convulsión,pending_fluent_review
+S307,SYMPTOM,polyuria,mixed,poliuria des de fa setmanes,pending_fluent_review
+S308,SYMPTOM,fatigue,mixed,cansament diario,pending_fluent_review
+S309,SYMPTOM,weight loss,mixed,pèrdua de peso,pending_fluent_review
+T001,TEST,chest radiograph,en,CXR,candidate_editorial_review
+T002,TEST,electrocardiogram,en,ECG,candidate_editorial_review
+T003,TEST,glycated haemoglobin test,en,HbA1c,candidate_editorial_review
+T004,TEST,urine culture,en,urine culture,candidate_editorial_review
+T005,TEST,complete blood count,en,CBC,candidate_editorial_review
+T006,TEST,spirometry,en,spirometry,candidate_editorial_review
+T007,TEST,abdominal ultrasound,en,abdominal US,candidate_editorial_review
+T008,TEST,thyroid function test,en,thyroid panel,candidate_editorial_review
+T009,TEST,echocardiogram,en,echo,candidate_editorial_review
+T010,TEST,neurological examination,en,neurological examination,candidate_editorial_review
+T011,TEST,wrist radiograph,en,wrist X-ray,candidate_editorial_review
+T012,TEST,computed tomography of head,en,non-contrast head CT,candidate_editorial_review
+T101,TEST,radiografía de tórax,es,Rx de tórax,pending_fluent_review
+T102,TEST,urocultivo,es,urocultivo,pending_fluent_review
+T103,TEST,hemograma,es,hemograma,pending_fluent_review
+T104,TEST,exploración neurológica,es,exploración neurológica,pending_fluent_review
+T105,TEST,perfil tiroideo,es,perfil tiroideo,pending_fluent_review
+T106,TEST,radiografía de muñeca,es,Rx de muñeca,pending_fluent_review
+T201,TEST,espirometria,ca,espirometria,pending_fluent_review
+T202,TEST,ecocardiograma,ca,eco cardíaca,pending_fluent_review
+T203,TEST,ecografia abdominal,ca,eco abdominal,pending_fluent_review
+T301,TEST,chest radiograph,mixed,Rx de tòrax,pending_fluent_review
+T302,TEST,computed tomography of head,mixed,TC cranial sense contrast,pending_fluent_review
+T303,TEST,glycated haemoglobin test,mixed,HbA1c,pending_fluent_review
+T490,TEST,laboratory panel,en,laboratory panel,candidate_editorial_review
+T491,TEST,laboratory panel,es,panel de laboratorio,pending_fluent_review
+T492,TEST,laboratory panel,ca,panell de laboratori,pending_fluent_review
+T493,TEST,laboratory panel,mixed,panel de laboratori,pending_fluent_review
+T501,TEST,chest radiograph,en,chest radiograph,candidate_editorial_review
+T502,TEST,chest radiograph,en,chest radiograph,candidate_editorial_review
+T503,TEST,abdominal ultrasound,en,abdominal ultrasound,candidate_editorial_review
+T504,TEST,renal ultrasound,en,renal ultrasound,candidate_editorial_review
+T505,TEST,abdominal ultrasound,en,abdominal ultrasound,candidate_editorial_review
+T506,TEST,chest radiograph,en,chest radiograph,candidate_editorial_review
+T507,TEST,abdominal ultrasound,en,abdominal ultrasound,candidate_editorial_review
+T508,TEST,thyroid ultrasound,en,thyroid ultrasound,candidate_editorial_review
+T509,TEST,chest radiograph,en,chest radiograph,candidate_editorial_review
+T510,TEST,computed tomography of head,en,head CT,candidate_editorial_review
+T511,TEST,wrist radiograph,en,wrist radiograph,candidate_editorial_review
+T512,TEST,computed tomography of head,en,head CT,candidate_editorial_review
+T513,TEST,radiografía de tórax,es,radiografía de tórax,pending_fluent_review
+T514,TEST,ecografía renal,es,ecografía renal,pending_fluent_review
+T515,TEST,ecografía abdominal,es,ecografía abdominal,pending_fluent_review
+T516,TEST,tomografía computarizada craneal,es,TC craneal,pending_fluent_review
+T517,TEST,ecografía tiroidea,es,ecografía tiroidea,pending_fluent_review
+T518,TEST,radiografía de muñeca,es,radiografía de muñeca,pending_fluent_review
+T519,TEST,radiografia de tòrax,ca,radiografia de tòrax,pending_fluent_review
+T520,TEST,radiografia de tòrax,ca,radiografia de tòrax,pending_fluent_review
+T521,TEST,ecografia abdominal,ca,ecografia abdominal,pending_fluent_review
+T522,TEST,radiografia de tòrax,mixed,Rx de tòrax,pending_fluent_review
+T523,TEST,tomografia computada cranial,mixed,TC cranial,pending_fluent_review
+T524,TEST,ecografia abdominal,mixed,eco abdominal,pending_fluent_review

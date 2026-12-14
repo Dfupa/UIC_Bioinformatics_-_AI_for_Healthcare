@@ -1,0 +1,16 @@
+{"subject_id": "H04-S01", "encounter_id": "H04-S01-E1", "age_years": 64, "hospitalized": true, "partition": "development"}
+{"subject_id": "H04-S02", "encounter_id": "H04-S02-E1", "age_years": 47, "hospitalized": true, "partition": "development"}
+{"subject_id": "H04-S03", "encounter_id": "H04-S03-E1", "age_years": 51, "hospitalized": true, "partition": "development"}
+{"subject_id": "H04-S04", "encounter_id": "H04-S04-E1", "age_years": 71, "hospitalized": true, "partition": "development"}
+{"subject_id": "H04-S05", "encounter_id": "H04-S05-E1", "age_years": 16, "hospitalized": true, "partition": "development"}
+{"subject_id": "H04-S06", "encounter_id": "H04-S06-E1", "age_years": 66, "hospitalized": true, "partition": "assessment"}
+{"subject_id": "H04-S07", "encounter_id": "H04-S07-E1", "age_years": 38, "hospitalized": false, "partition": "assessment"}
+{"subject_id": "H04-S08", "encounter_id": "H04-S08-E1", "age_years": 58, "hospitalized": true, "partition": "assessment"}
+{"subject_id": "H04-S09", "encounter_id": "H04-S09-E1", "age_years": 82, "hospitalized": true, "partition": "assessment"}
+{"subject_id": "H04-S10", "encounter_id": "H04-S10-E1", "age_years": 61, "hospitalized": true, "partition": "assessment"}
+{"subject_id": "H04-S11", "encounter_id": "H04-S11-E1", "age_years": 45, "hospitalized": true, "partition": "assessment"}
+{"subject_id": "H04-S12", "encounter_id": "H04-S12-E1", "age_years": 59, "hospitalized": true, "partition": "assessment"}
+{"subject_id": "H04-S13", "encounter_id": "H04-S13-E1", "age_years": 73, "hospitalized": true, "partition": "assessment"}
+{"subject_id": "H04-S14", "encounter_id": "H04-S14-E1", "age_years": 68, "hospitalized": true, "partition": "assessment"}
+{"subject_id": "H04-S15", "encounter_id": "H04-S15-E1", "age_years": 55, "hospitalized": true, "partition": "assessment"}
+{"subject_id": "H04-S16", "encounter_id": "H04-S16-E1", "age_years": 40, "hospitalized": true, "partition": "assessment"}

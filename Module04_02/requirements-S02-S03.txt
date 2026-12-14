@@ -1,0 +1,15 @@
+# Shared CPU notebook environment. Use Python 3.10.
+pandas==2.3.3
+spacy==3.7.6
+scikit-learn==1.7.2
+scispacy==0.6.2
+numpy==1.26.4
+jsonschema==4.26.0
+ipykernel==7.3.0
+jupyterlab==4.6.4
+notebook>=7,<8
+matplotlib>=3.9,<4
+en-ner-bc5cdr-md @ https://s3-us-west-2.amazonaws.com/ai2-s2-scispacy/releases/v0.5.4/en_ner_bc5cdr_md-0.5.4.tar.gz#sha256=ffc73130a710edf851206199720cb2c744a043e032f5da6ba4bb36863deca778
+flair==0.15.1
+torch==2.10.0
+transformers==4.57.6

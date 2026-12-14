@@ -1,0 +1,33 @@
+query_alias_id,concept_id,canonical_concept,language,source_term,normalized_english_term,include_in_query,ambiguity_note,review_status
+S02-A-CAP-01,CAP,adult community-acquired or severe pneumonia,en,pneumonia,pneumonia,yes,English seed term; students must still inspect retrieval errors.,candidate_editorial_review
+S02-A-CAP-02,CAP,adult community-acquired or severe pneumonia,en,community-acquired pneumonia,community-acquired pneumonia,yes,English seed term; students must still inspect retrieval errors.,candidate_editorial_review
+S02-A-CAP-03,CAP,adult community-acquired or severe pneumonia,en,severe pneumonia,severe pneumonia,yes,English seed term; students must still inspect retrieval errors.,candidate_editorial_review
+S02-A-CAP-04,CAP,adult community-acquired or severe pneumonia,en,bacterial pneumonia,bacterial pneumonia,yes,English seed term; students must still inspect retrieval errors.,candidate_editorial_review
+S02-A-CAP-05,CAP,adult community-acquired or severe pneumonia,es,neumonía,pneumonia,yes,Requires fluent-speaker review before release.,pending_fluent_review
+S02-A-CAP-06,CAP,adult community-acquired or severe pneumonia,es,neumonía adquirida en la comunidad,community-acquired pneumonia,yes,Requires fluent-speaker review before release.,pending_fluent_review
+S02-A-CAP-07,CAP,adult community-acquired or severe pneumonia,ca,pneumònia adquirida a la comunitat,community-acquired pneumonia,yes,Requires fluent-speaker review before release.,pending_fluent_review
+S02-A-CAP-08,CAP,adult community-acquired or severe pneumonia,mixed,neumonía comunitària,community-acquired pneumonia,yes,Requires fluent-speaker review before release.,pending_fluent_review
+S02-A-COUGH-01,COUGH,"human cough assessment, measurement, or treatment",en,cough,cough,yes,English seed term; students must still inspect retrieval errors.,candidate_editorial_review
+S02-A-COUGH-02,COUGH,"human cough assessment, measurement, or treatment",en,chronic cough,chronic cough,yes,English seed term; students must still inspect retrieval errors.,candidate_editorial_review
+S02-A-COUGH-03,COUGH,"human cough assessment, measurement, or treatment",en,refractory cough,refractory cough,yes,English seed term; students must still inspect retrieval errors.,candidate_editorial_review
+S02-A-COUGH-04,COUGH,"human cough assessment, measurement, or treatment",en,cough hypersensitivity,cough hypersensitivity,yes,English seed term; students must still inspect retrieval errors.,candidate_editorial_review
+S02-A-COUGH-05,COUGH,"human cough assessment, measurement, or treatment",es,tos,cough,yes,Requires fluent-speaker review before release.,pending_fluent_review
+S02-A-COUGH-06,COUGH,"human cough assessment, measurement, or treatment",es,tos crónica,chronic cough,yes,Requires fluent-speaker review before release.,pending_fluent_review
+S02-A-COUGH-07,COUGH,"human cough assessment, measurement, or treatment",ca,tos crònica,chronic cough,yes,Requires fluent-speaker review before release.,pending_fluent_review
+S02-A-COUGH-08,COUGH,"human cough assessment, measurement, or treatment",mixed,tos crónica persistent,persistent chronic cough,yes,Requires fluent-speaker review before release.,pending_fluent_review
+S02-A-CHEST-01,CHEST,adult acute non-traumatic chest pain,en,chest pain,chest pain,yes,English seed term; students must still inspect retrieval errors.,candidate_editorial_review
+S02-A-CHEST-02,CHEST,adult acute non-traumatic chest pain,en,acute chest pain,acute chest pain,yes,English seed term; students must still inspect retrieval errors.,candidate_editorial_review
+S02-A-CHEST-03,CHEST,adult acute non-traumatic chest pain,en,non-traumatic chest pain,non-traumatic chest pain,yes,English seed term; students must still inspect retrieval errors.,candidate_editorial_review
+S02-A-CHEST-04,CHEST,adult acute non-traumatic chest pain,en,chest discomfort,chest discomfort,yes,English seed term; students must still inspect retrieval errors.,candidate_editorial_review
+S02-A-CHEST-05,CHEST,adult acute non-traumatic chest pain,es,dolor torácico,chest pain,yes,Requires fluent-speaker review before release.,pending_fluent_review
+S02-A-CHEST-06,CHEST,adult acute non-traumatic chest pain,es,dolor en el pecho,chest pain,yes,Requires fluent-speaker review before release.,pending_fluent_review
+S02-A-CHEST-07,CHEST,adult acute non-traumatic chest pain,ca,dolor toràcic,chest pain,yes,Requires fluent-speaker review before release.,pending_fluent_review
+S02-A-CHEST-08,CHEST,adult acute non-traumatic chest pain,mixed,dolor torácico no traumàtic,non-traumatic chest pain,yes,Requires fluent-speaker review before release.,pending_fluent_review
+S02-A-FEVER-01,FEVER,human fever as a clinical finding,en,fever,fever,yes,English seed term; students must still inspect retrieval errors.,candidate_editorial_review
+S02-A-FEVER-02,FEVER,human fever as a clinical finding,en,febrile illness,febrile illness,yes,English seed term; students must still inspect retrieval errors.,candidate_editorial_review
+S02-A-FEVER-03,FEVER,human fever as a clinical finding,en,acute fever,acute fever,yes,English seed term; students must still inspect retrieval errors.,candidate_editorial_review
+S02-A-FEVER-04,FEVER,human fever as a clinical finding,en,recurrent fever,recurrent fever,yes,English seed term; students must still inspect retrieval errors.,candidate_editorial_review
+S02-A-FEVER-05,FEVER,human fever as a clinical finding,es,fiebre,fever,yes,Requires fluent-speaker review before release.,pending_fluent_review
+S02-A-FEVER-06,FEVER,human fever as a clinical finding,es,síndrome febril,febrile syndrome,yes,Requires fluent-speaker review before release.,pending_fluent_review
+S02-A-FEVER-07,FEVER,human fever as a clinical finding,ca,febre,fever,yes,Requires fluent-speaker review before release.,pending_fluent_review
+S02-A-FEVER-08,FEVER,human fever as a clinical finding,mixed,fiebre recurrent amb adenopaties,recurrent fever with lymphadenopathy,yes,Requires fluent-speaker review before release.,pending_fluent_review
